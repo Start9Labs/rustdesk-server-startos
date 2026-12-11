@@ -14,7 +14,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
   // Both binaries work out of the same directory: hbbs writes the key pair
   // there and hbbr loads it, so the relay validates the same key.
   const dataMounts = sdk.Mounts.of().mountVolume({
-    volumeId: 'main',
+    volume: sdk.volumes.main,
     subpath: null,
     mountpoint: dataMountpoint,
     readonly: false,
